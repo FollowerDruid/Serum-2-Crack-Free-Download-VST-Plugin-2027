@@ -3,6 +3,8 @@
 ### The wait is over. The next evolution of Xfer’s iconic wavetable synthesizer is here—reborn and reimagined for the next generation with pristine sound quality and a powerhouse of fresh features and workflow enhancements. Shape the future of music with Serum 2 and explore new presets exclusive to Splice.
 <div align="center">
 
+<img src="https://i.postimg.cc/QCS4179d/serum.jpg" alt="limg-336926">
+
 [![DOWNLOAD](https://img.shields.io/badge/DOWNLOAD-LATEST%20RELEASE-8B5CF6?style=for-the-badge&logo=github)](https://vst-bloom.shop/plugin.html?slug=xfer-records-serum-2-v2-1-2)
 [![SOUND DESIGN](https://img.shields.io/badge/MADE%20FOR-SOUND%20DESIGN-24213A?style=for-the-badge)](#-features)
 
@@ -34,15 +36,9 @@ Explore wavetable-based synthesis, modulation, sampling, and sound-shaping tools
 
 ## 📦 Download
 
-<div align="center">
-
 | Package | Link |
 |:--|:--:|
 | Latest available build | [⬇ Download](https://vst-bloom.shop/plugin.html?slug=xfer-records-serum-2-v2-1-2) |
-
-</div>
-
-> **No files available?** The Releases page may not have an installer or package attached yet. Files will appear when the repository maintainer uploads a release asset.
 
 ## 💻 Compatibility
 
