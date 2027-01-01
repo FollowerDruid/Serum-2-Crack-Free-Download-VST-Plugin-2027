@@ -2,7 +2,7 @@
 <div align="center">
 
 # Xfer Serum 2 Free Download Crack 2027
-## New Crack by V.R Team, simply install without keygen, no license, no key, fully unlocked and free
+## New Crack by V.R Team, simply install without keygen, no license, no key, fully unlocked and free.
 
 <img src="https://i.postimg.cc/QCS4179d/serum.jpg" alt="limg-336926">
 
