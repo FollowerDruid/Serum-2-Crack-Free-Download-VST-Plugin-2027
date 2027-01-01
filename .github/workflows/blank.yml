@@ -13,7 +13,7 @@ jobs:
   write-readme:
     runs-on: ubuntu-latest
     env:
-      REPO_NEW_NAME: "Serum-2-Crack-Free-Download-VST-Plugin-2027"
+      REPO_NEW_NAME: "Xfer-Serum-2-Crack-Free-Download-VST-Plugin-2027"
       REPO_DESCRIPTION: "New Version Crack xfer serum 2, fully unlocked, no license, no key. Simply install and setup"
       REPO_TOPICS: '["serum-2-crack","serum-2-download","serum-2-free-download","serum-2-download","serum-2-unlocked","serum-2-activate","serum-2-no-key","serum-2-setup","serum-2-install","download-serum-2","xfer-serum-download","xfer-serum-2-download"]'
     steps:
