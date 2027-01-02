@@ -26,7 +26,7 @@
 
 A creative sound-design environment for producers, musicians, and electronic artists
 
-Explore wavetable-based synthesis, modulation, sampling, and sound-shaping tools. Build evolving pads, expressive leads, powerful basses, atmospheric textures, and experimental sounds.
+Explore wavetable-based synthesis, modulation, sampling, and sound-shaping tools. Build evolving pads, expressive leads, powerful basses, atmospheric textures, and experimental sounds
 
 ## 🎛️ Features
 
